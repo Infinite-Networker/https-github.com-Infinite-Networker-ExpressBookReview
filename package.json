@@ -1,0 +1,24 @@
+{
+  "name": "expressbookreviews",
+  "version": "1.0.0",
+  "description": "Express Book Review final project - general.js uses Axios with async/await and promise callbacks to retrieve books by ISBN, author, title and the full list.",
+  "main": "final_project/index.js",
+  "scripts": {
+    "start": "node final_project/index.js",
+    "test": "node final_project/test.js"
+  },
+  "keywords": [
+    "express",
+    "books",
+    "axios",
+    "async-await"
+  ],
+  "author": "Infinite-Networker",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.7.7",
+    "express": "^4.21.2",
+    "express-session": "^1.18.1",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
